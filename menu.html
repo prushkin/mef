@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="Меню портфолио в стиле игрового меню: выбери раздел стрелками или мышью">
+<title>Меню — Портфолио</title>
+<link rel="icon" href="images/deco/star8-l.png">
+<link rel="stylesheet" href="css/menu.css">
+</head>
+<body>
+<div class="sea" aria-hidden="true">
+  <div class="rays"></div>
+  <svg class="surface" viewBox="0 0 1200 120" preserveAspectRatio="none"><path d="M0 60 Q150 20 300 60 T600 60 T900 60 T1200 60 V0 H0Z"/><path d="M0 70 Q150 35 300 70 T600 70 T900 70 T1200 70 V0 H0Z"/></svg>
+  <canvas id="bubbles"></canvas>
+</div>
+<div class="hbbg" aria-hidden="true"></div>
+<div class="hblogo" aria-hidden="true"><i>P</i>ortfolio<svg viewBox="0 0 120 24"><polyline points="0,12 34,12 40,12 46,3 52,21 58,7 63,12 120,12"/></svg></div>
+<section class="hbpanel" id="hbpanel" aria-hidden="true">
+  <div class="num" id="hbNum">01</div>
+  <small id="hbMeta"></small>
+  <h2 id="hbTitle"></h2>
+  <svg viewBox="0 0 300 24" class="line"><polyline points="0,12 120,12 132,12 142,3 152,21 162,7 170,12 300,12"/></svg>
+  <p id="hbDesc"></p>
+  <button type="button" id="hbOpen">Открыть раздел ▶</button>
+</section>
+<div class="shards" aria-hidden="true"><i></i><i></i><i></i></div>
+<img class="emblem" src="images/deco/star8-d.png" alt="" aria-hidden="true">
+<div class="ghost" id="ghost" aria-hidden="true">WORKS</div>
+
+<div class="info"><small>Портфолио</small><b data-author>Ткаченко Екатерина</b><span data-group>WD-2-135</span></div>
+
+<nav aria-label="Меню разделов"><ul class="menu" id="menu">
+<li><a href="works.html" data-meta="73 задания по темам" data-en="WORKS" data-desc="Практические работы по темам: безопасность, ОС, антивирусы, диагностика ПК.">Работы</a></li>
+<li><a href="blender.html" data-meta="5 3D-моделей" data-en="BLENDER" data-desc="3D-модели из Blender и этапы их создания.">Blender</a></li>
+<li><a href="figma.html" data-meta="3 прототипа" data-en="FIGMA" data-desc="Интерактивные прототипы: магазин одежды, библиотека, приют для животных.">Figma</a></li>
+<li><a href="ux.html" data-meta="Принципы и примеры" data-en="UX / UI" data-desc="Принципы UX/UI и как они применены в моих проектах.">UX/UI</a></li>
+<li><a href="tech.html" data-meta="HTML · CSS · JavaScript" data-en="HTML CSS" data-desc="Технологии, использованные при создании этого сайта.">HTML и CSS</a></li>
+<li><a href="reviews.html" data-meta="Форма и база данных" data-en="REVIEWS" data-desc="Форма отзывов и база данных.">Отзывы</a></li>
+</ul></nav>
+
+<div class="command">
+  <small>Command</small>
+  <p id="desc"></p>
+  <div class="keys"><button type="button" id="btnOk"><b>A</b> Открыть</button><button type="button" id="btnBack"><b>B</b> На главную</button></div>
+  <span class="hint">↑ ↓ — выбор · Enter — открыть · Esc — назад</span>
+</div>
+<button type="button" class="styleBtn" id="styleBtn">Стиль: Persona</button>
+<div class="splash" id="splash" aria-hidden="true"></div>
+<script src="js/config.js"></script>
+<script src="js/egg.js"></script>
+<script src="js/menu.js"></script>
+</body>
+</html>

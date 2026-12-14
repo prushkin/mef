@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Учебное портфолио: практические работы, Blender, Figma, UX/UI">
+<title>HTML и CSS — Портфолио</title>
+<link rel="icon" href="images/deco/star8-l.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html"><b>&lt;/&gt;</b> <span data-author>Ткаченко Екатерина</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">☰ Меню</button>
+    <nav class="nav" id="nav" aria-label="Основное меню">
+<a href="index.html">Главная</a>
+<a href="works.html">Работы</a>
+<a href="blender.html">Blender</a>
+<a href="figma.html">Figma</a>
+<a href="ux.html">UX/UI</a>
+<a href="tech.html" class="active" aria-current="page">HTML и CSS</a>
+<a href="reviews.html">Отзывы</a>
+    </nav>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Переключить тему">☀ Светлая</button>
+  </div>
+</header>
+<main>
+<h1>Использованные <span>HTML и CSS</span></h1>
+<p class="muted">Из чего сделан этот сайт и несколько примеров из его кода.</p>
+<h2>HTML-элементы</h2><div class="table-wrap"><table><tr><th>Элемент</th><th>Для чего</th><th>Пример</th></tr><tr><td><code>header</code></td><td>Шапка сайта с логотипом и меню</td><td><code>&lt;header class="site-header"&gt;</code></td></tr><tr><td><code>nav</code></td><td>Блок навигации</td><td><code>&lt;nav class="nav"&gt;</code></td></tr><tr><td><code>main</code></td><td>Основное содержимое страницы</td><td><code>&lt;main&gt;</code></td></tr><tr><td><code>section</code></td><td>Тематический раздел</td><td><code>&lt;section class="work-section"&gt;</code></td></tr><tr><td><code>article</code></td><td>Самостоятельный блок (работа, отзыв)</td><td><code>&lt;article class="task"&gt;</code></td></tr><tr><td><code>h1–h3</code></td><td>Заголовки разных уровней</td><td><code>&lt;h2&gt;Принципы UX/UI&lt;/h2&gt;</code></td></tr><tr><td><code>table</code></td><td>Таблицы в работах</td><td><code>&lt;table&gt;&lt;tr&gt;&lt;th&gt;…</code></td></tr><tr><td><code>form</code></td><td>Форма отзыва</td><td><code>&lt;form id="reviewForm"&gt;</code></td></tr><tr><td><code>input, select, textarea</code></td><td>Поля ввода данных</td><td><code>&lt;input type="email"&gt;</code></td></tr><tr><td><code>img</code></td><td>Картинки Blender и Figma</td><td><code>&lt;img src="images/…" alt="…"&gt;</code></td></tr><tr><td><code>button</code></td><td>Кнопки и переключатели</td><td><code>&lt;button id="themeBtn"&gt;</code></td></tr><tr><td><code>footer</code></td><td>Подвал сайта</td><td><code>&lt;footer class="site-footer"&gt;</code></td></tr></table></div>
+<h2>CSS-свойства</h2><div class="table-wrap"><table><tr><th>Свойство</th><th>За что отвечает</th><th>Пример</th></tr><tr><td><code>background</code></td><td>Цвет фона блоков</td><td><code>background: var(--surface);</code></td></tr><tr><td><code>color</code></td><td>Цвет текста</td><td><code>color: var(--accent);</code></td></tr><tr><td><code>display: grid</code></td><td>Сетки карточек</td><td><code>grid-template-columns: repeat(auto-fit, minmax(260px,1fr));</code></td></tr><tr><td><code>display: flex</code></td><td>Выравнивание шапки</td><td><code>display:flex; align-items:center;</code></td></tr><tr><td><code>border-radius</code></td><td>Скругление углов</td><td><code>border-radius: 12px;</code></td></tr><tr><td><code>padding</code></td><td>Внутренние отступы</td><td><code>padding: 16px 20px;</code></td></tr><tr><td><code>margin</code></td><td>Внешние отступы</td><td><code>margin: 0 auto;</code></td></tr><tr><td><code>position: sticky</code></td><td>Закреплённое меню</td><td><code>position: sticky; top: 0;</code></td></tr><tr><td><code>font-size</code></td><td>Размер шрифта</td><td><code>font-size: clamp(28px,5vw,42px);</code></td></tr><tr><td><code>transition</code></td><td>Плавное изменение</td><td><code>transition: transform .25s;</code></td></tr><tr><td><code>@media</code></td><td>Адаптивность</td><td><code>@media (max-width: 680px){…}</code></td></tr><tr><td><code>overflow-x</code></td><td>Прокрутка таблиц</td><td><code>overflow-x: auto;</code></td></tr><tr><td><code>CSS-переменные</code></td><td>Светлая и тёмная темы</td><td><code>--bg: #12151d;</code></td></tr></table></div>
+<h2>Фрагмент кода</h2>
+<pre><code>:root { --accent: #ff4658; }
+.card {
+  background: var(--surface);
+  border-radius: 12px;
+  padding: 16px 20px;
+}</code></pre><p>Этот код делает все карточки на сайте одинаковыми. А если поменять цвет в переменной, он сменится сразу везде.</p>
+</main>
+<footer class="site-footer">
+  <span class="deco-wings small" aria-hidden="true"></span>
+  <img class="footer-cluster" src="images/deco/cluster.png" alt="">
+  <p class="sparkles" aria-hidden="true"><i></i><i class="big"></i><i></i></p>
+  <p><strong data-author>Ткаченко Екатерина</strong> · группа <span data-group>WD-2-135</span> · <span data-year>2026</span></p>
+  <p>Учебный проект.</p>
+</footer>
+<button id="top" type="button" aria-label="Наверх">↑</button>
+<script src="js/config.js"></script>
+<script src="js/egg.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

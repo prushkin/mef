@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Учебное портфолио: практические работы, Blender, Figma, UX/UI">
+<title>Отзывы — Портфолио</title>
+<link rel="icon" href="images/deco/star8-l.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html"><b>&lt;/&gt;</b> <span data-author>Ткаченко Екатерина</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">☰ Меню</button>
+    <nav class="nav" id="nav" aria-label="Основное меню">
+<a href="index.html">Главная</a>
+<a href="works.html">Работы</a>
+<a href="blender.html">Blender</a>
+<a href="figma.html">Figma</a>
+<a href="ux.html">UX/UI</a>
+<a href="tech.html">HTML и CSS</a>
+<a href="reviews.html" class="active" aria-current="page">Отзывы</a>
+    </nav>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Переключить тему">☀ Светлая</button>
+  </div>
+</header>
+<main>
+<h1>Отзывы о <span>портфолио</span></h1>
+<p class="muted">Напишите, что вы думаете о моём сайте. Email указывать не обязательно, и его никто не увидит.</p>
+<h2 style="margin-top:20px">Новый отзыв</h2>
+<form id="reviewForm" class="card" novalidate>
+<div class="two-cols">
+<div class="form-row"><label for="name">Имя <span class="req">*</span></label><input id="name" name="name" type="text" maxlength="50" autocomplete="name"><p class="field-error" id="err-name"></p></div>
+<div class="form-row"><label for="email">Email <span class="opt">(необязательно)</span></label><input id="email" name="email" type="email" autocomplete="email"><p class="field-error" id="err-email"></p></div>
+<div class="form-row"><label for="rating">Оценка <span class="req">*</span></label><select id="rating" name="rating"><option value="">Выберите…</option><option value="5">5 — отлично</option><option value="4">4 — хорошо</option><option value="3">3 — нормально</option><option value="2">2 — слабо</option><option value="1">1 — плохо</option></select><p class="field-error" id="err-rating"></p></div>
+<div class="form-row"><label for="category">Тема <span class="req">*</span></label><select id="category" name="category"><option value="">Выберите…</option><option>Дизайн</option><option>Содержание</option><option>Blender</option><option>Figma</option><option>Другое</option></select><p class="field-error" id="err-category"></p></div>
+</div>
+<div class="form-row"><label for="message">Сообщение <span class="req">*</span></label><textarea id="message" name="message" rows="4" maxlength="500"></textarea><p class="hint" id="msgCounter">0 / 500</p><p class="field-error" id="err-message"></p></div>
+<p class="hint"><span class="req">*</span> — обязательные поля</p>
+<button class="btn" type="submit">Отправить</button>
+<p id="formNotice" class="notice" hidden></p>
+</form>
+<h2>Все отзывы</h2>
+<div class="grid" id="stats"></div>
+<div class="toolbar" style="margin-top:16px">
+<div><label for="q" class="visually-hidden">Поиск</label><input id="q" type="search" placeholder="Поиск по имени и тексту…" style="width:100%;padding:11px;font-size:16px;background:var(--surface-2);color:var(--text);border:1px solid var(--border);border-radius:8px"></div>
+<div><label for="filterCat" class="visually-hidden">Тема</label><select id="filterCat"><option value="all">Все темы</option><option>Дизайн</option><option>Содержание</option><option>Blender</option><option>Figma</option><option>Другое</option></select></div>
+<div><label for="sortBy" class="visually-hidden">Сортировка</label><select id="sortBy"><option value="new">Сначала новые</option><option value="old">Сначала старые</option><option value="high">Высокая оценка</option><option value="low">Низкая оценка</option></select></div>
+</div>
+<button class="btn btn-outline btn-small" id="reloadBtn" type="button">Обновить из базы</button>
+<p id="listNotice" class="notice info" hidden></p>
+<div id="reviewList" style="margin-top:12px"></div>
+</main>
+<footer class="site-footer">
+  <span class="deco-wings small" aria-hidden="true"></span>
+  <img class="footer-cluster" src="images/deco/cluster.png" alt="">
+  <p class="sparkles" aria-hidden="true"><i></i><i class="big"></i><i></i></p>
+  <p><strong data-author>Ткаченко Екатерина</strong> · группа <span data-group>WD-2-135</span> · <span data-year>2026</span></p>
+  <p>Учебный проект.</p>
+</footer>
+<button id="top" type="button" aria-label="Наверх">↑</button>
+<script src="js/config.js"></script>
+<script src="js/egg.js"></script>
+<script src="js/main.js"></script>
+<script src="js/validate.js"></script>
+<script src="js/db.js"></script>
+<script src="js/reviews.js"></script>
+</body>
+</html>

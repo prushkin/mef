@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Учебное портфолио: практические работы, Blender, Figma, UX/UI">
+<title>Работы в Blender — Портфолио</title>
+<link rel="icon" href="images/deco/star8-l.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html"><b>&lt;/&gt;</b> <span data-author>Ткаченко Екатерина</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">☰ Меню</button>
+    <nav class="nav" id="nav" aria-label="Основное меню">
+<a href="index.html">Главная</a>
+<a href="works.html">Работы</a>
+<a href="blender.html" class="active" aria-current="page">Blender</a>
+<a href="figma.html">Figma</a>
+<a href="ux.html">UX/UI</a>
+<a href="tech.html">HTML и CSS</a>
+<a href="reviews.html">Отзывы</a>
+    </nav>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Переключить тему">☀ Светлая</button>
+  </div>
+</header>
+<main>
+<h1>Работы в <span>Blender</span></h1>
+<p class="muted">Мои первые 3D-модели в Blender. Нажмите на картинку, чтобы рассмотреть поближе, а стрелками можно листать дальше.</p>
+<div class="grid"><article class="work-card">
+<button class="thumb" type="button" data-zoom="images/blender-sword.jpg" data-title="Меч с зазубренным лезвием" aria-label="Увеличить: Меч с зазубренным лезвием"><img src="images/blender-sword.jpg" alt="Меч с зазубренным лезвием" loading="lazy" data-fallback="Изображение не загрузилось"></button>
+<div class="info"><h3>Меч с зазубренным лезвием</h3><p>Длинный меч с изогнутыми шипами по бокам и рукоятью с кольцами. Он выделен оранжевым контуром в окне Blender.</p>
+<p><b>Инструменты:</b></p><p><span class="badge">Extrude</span><span class="badge">Loop Cut</span><span class="badge">Scale</span><span class="badge">Mirror</span><span class="badge">Edit Mode</span></p>
+<p><b>Этапы создания:</b></p><ol class="steps"><li>Создана основа лезвия из плоской формы.</li><li>Выдавлены шипы вдоль края.</li><li>Сделана рукоять и гарда.</li><li>Назначен красный материал с узором.</li></ol></div></article><article class="work-card">
+<button class="thumb" type="button" data-zoom="images/blender-cubes.jpg" data-title="Ступенчатая композиция из кубов" aria-label="Увеличить: Ступенчатая композиция из кубов"><img src="images/blender-cubes.jpg" alt="Ступенчатая композиция из кубов" loading="lazy" data-fallback="Изображение не загрузилось"></button>
+<div class="info"><h3>Ступенчатая композиция из кубов</h3><p>Кубы разной высоты, стоящие рядами. Похоже на городские дома или столбики диаграммы. Хорошо видны тени.</p>
+<p><b>Инструменты:</b></p><p><span class="badge">Cube</span><span class="badge">Array</span><span class="badge">Scale по оси Z</span><span class="badge">Освещение</span></p>
+<p><b>Этапы создания:</b></p><ol class="steps"><li>Добавлен куб и размножен по сетке.</li><li>Высота каждого куба изменена.</li><li>Настроен свет, чтобы получились тени.</li></ol></div></article><article class="work-card">
+<button class="thumb" type="button" data-zoom="images/blender-ring-wall.jpg" data-title="Кольцо и стена" aria-label="Увеличить: Кольцо и стена"><img src="images/blender-ring-wall.jpg" alt="Кольцо и стена" loading="lazy" data-fallback="Изображение не загрузилось"></button>
+<div class="info"><h3>Кольцо и стена</h3><p>Плоское кольцо и большая стена. Рядом стоит камера, а у кольца включены стрелочки для перемещения.</p>
+<p><b>Инструменты:</b></p><p><span class="badge">Torus</span><span class="badge">Cube</span><span class="badge">Scale</span><span class="badge">Camera</span><span class="badge">Gizmo</span></p>
+<p><b>Этапы создания:</b></p><ol class="steps"><li>Добавлен тор и сплющен по оси.</li><li>Создана стена из куба.</li><li>Поставлена камера для обзора сцены.</li></ol></div></article><article class="work-card">
+<button class="thumb" type="button" data-zoom="images/blender-character.jpg" data-title="Простой персонаж из блоков" aria-label="Увеличить: Простой персонаж из блоков"><img src="images/blender-character.jpg" alt="Простой персонаж из блоков" loading="lazy" data-fallback="Изображение не загрузилось"></button>
+<div class="info"><h3>Простой персонаж из блоков</h3><p>Человечек из прямоугольных частей: голова, туловище, руки и ноги. Я добавила ему кость, чтобы потом его можно было двигать.</p>
+<p><b>Инструменты:</b></p><p><span class="badge">Cube</span><span class="badge">Scale</span><span class="badge">Armature</span><span class="badge">Object Mode</span></p>
+<p><b>Этапы создания:</b></p><ol class="steps"><li>Из кубов собраны части тела.</li><li>Размеры подогнаны под пропорции фигуры.</li><li>Добавлена кость для управления позой.</li></ol></div></article><article class="work-card">
+<button class="thumb" type="button" data-zoom="images/blender-cup.jpg" data-title="Чашка" aria-label="Увеличить: Чашка"><img src="images/blender-cup.jpg" alt="Чашка" loading="lazy" data-fallback="Изображение не загрузилось"></button>
+<div class="info"><h3>Чашка</h3><p>Чашка с широким краем и ручкой. Видна сетка из полигонов, и чашка сужается к низу.</p>
+<p><b>Инструменты:</b></p><p><span class="badge">Cylinder</span><span class="badge">Loop Cut</span><span class="badge">Inset</span><span class="badge">Extrude</span><span class="badge">Wireframe</span></p>
+<p><b>Этапы создания:</b></p><ol class="steps"><li>Взят цилиндр и сужен книзу.</li><li>Внутри выдавлена полость.</li><li>Добавлена ручка.</li></ol></div></article></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Просмотр изображения"><div class="modal-box"><img src="" alt=""><p></p>
+<div class="modal-nav"><button class="btn btn-outline" data-prev type="button">← Назад</button><button class="btn btn-outline" data-close type="button">Закрыть</button><button class="btn btn-outline" data-next type="button">Вперёд →</button></div></div></div>
+</main>
+<footer class="site-footer">
+  <span class="deco-wings small" aria-hidden="true"></span>
+  <img class="footer-cluster" src="images/deco/cluster.png" alt="">
+  <p class="sparkles" aria-hidden="true"><i></i><i class="big"></i><i></i></p>
+  <p><strong data-author>Ткаченко Екатерина</strong> · группа <span data-group>WD-2-135</span> · <span data-year>2026</span></p>
+  <p>Учебный проект.</p>
+</footer>
+<button id="top" type="button" aria-label="Наверх">↑</button>
+<script src="js/config.js"></script>
+<script src="js/egg.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

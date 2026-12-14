@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Портфолио студента: практические работы, Blender, Figma, UX/UI">
+<title>Главная — Портфолио</title>
+<link rel="icon" href="images/deco/star8-l.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html"><b>&lt;/&gt;</b> <span data-author>Ткаченко Екатерина</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">☰ Меню</button>
+    <nav class="nav" id="nav" aria-label="Основное меню">
+<a href="index.html" class="active" aria-current="page">Главная</a>
+<a href="works.html">Работы</a>
+<a href="blender.html">Blender</a>
+<a href="figma.html">Figma</a>
+<a href="ux.html">UX/UI</a>
+<a href="tech.html">HTML и CSS</a>
+<a href="reviews.html">Отзывы</a>
+    </nav>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Переключить тему">☀ Светлая</button>
+  </div>
+</header>
+<main>
+<section class="hero">
+<span class="deco-wings" aria-hidden="true"></span>
+<p class="hello">Добро пожаловать ✦</p>
+<h1>Привет! Я <span data-author>Ткаченко Екатерина</span></h1>
+<p>Я учусь на веб-дизайнера в группе <b data-group>WD-2-135</b>. Пока осваиваю HTML, CSS и JavaScript, рисую макеты в Figma и пробую делать 3D в Blender.</p>
+<p>Это моё учебное портфолио. Тут лежит всё, что я сделала за время учёбы: практические работы про компьютеры и безопасность, мои модели из Blender, макеты из Figma и работы по веб-технологиям. Что-то получилось лучше, что-то хуже, но я стараюсь и учусь.</p>
+<div class="actions"><a class="btn" href="menu.html">Открыть меню ▶</a><a class="btn btn-outline" href="works.html">Смотреть работы</a><a class="btn btn-outline" href="reviews.html">Оставить отзыв</a></div>
+</section>
+<div class="divider" aria-hidden="true"></div>
+<h2 style="margin-top:0">Разделы сайта</h2>
+<div class="grid">
+<a class="card" href="works.html" style="text-decoration:none;color:inherit"><h3>Практические работы</h3><p class="muted" style="margin:0">Результаты заданий по темам.</p></a>
+<a class="card" href="blender.html" style="text-decoration:none;color:inherit"><h3>Работы в Blender</h3><p class="muted" style="margin:0">3D-модели и этапы их создания.</p></a>
+<a class="card" href="figma.html" style="text-decoration:none;color:inherit"><h3>Прототипы в Figma</h3><p class="muted" style="margin:0">Интерактивные макеты интерфейсов.</p></a>
+<a class="card" href="ux.html" style="text-decoration:none;color:inherit"><h3>Принципы UX/UI</h3><p class="muted" style="margin:0">Как они применены в проектах.</p></a>
+<a class="card" href="tech.html" style="text-decoration:none;color:inherit"><h3>HTML и CSS</h3><p class="muted" style="margin:0">Технологии, использованные на сайте.</p></a>
+<a class="card" href="reviews.html" style="text-decoration:none;color:inherit"><h3>Отзывы</h3><p class="muted" style="margin:0">Форма и база данных отзывов.</p></a>
+</div>
+<h2>Практические работы по темам</h2>
+<div class="grid"><a class="card" href="works.html#safety" style="text-decoration:none;color:inherit"><h3>Техника безопасности и охрана труда</h3><p class="muted" style="margin:0">Работ: 26</p></a><a class="card" href="works.html#os" style="text-decoration:none;color:inherit"><h3>Операционные системы</h3><p class="muted" style="margin:0">Работ: 14</p></a><a class="card" href="works.html#software" style="text-decoration:none;color:inherit"><h3>Антивирусы и прикладные программы</h3><p class="muted" style="margin:0">Работ: 13</p></a><a class="card" href="works.html#infosec" style="text-decoration:none;color:inherit"><h3>Информационная безопасность и резервное копирование</h3><p class="muted" style="margin:0">Работ: 17</p></a><a class="card" href="works.html#diag" style="text-decoration:none;color:inherit"><h3>Диагностика ПК и установка Linux Mint</h3><p class="muted" style="margin:0">Работ: 3</p></a></div>
+<h2>Несколько слов от меня</h2>
+<p>Я очень рада, что люди могут увидеть этот сайт. А раз они его видят, значит, он работает!</p>
+<h2>Назначение портфолио</h2>
+<p>Здесь можно посмотреть, чему я научилась, и быстро найти нужную тему. А ещё сайт можно использовать как шпаргалку по основам работы с компьютером.</p>
+</main>
+<footer class="site-footer">
+  <span class="deco-wings small" aria-hidden="true"></span>
+  <img class="footer-cluster" src="images/deco/cluster.png" alt="">
+  <p class="sparkles" aria-hidden="true"><i></i><i class="big"></i><i></i></p>
+  <p><strong data-author>Ткаченко Екатерина</strong> · группа <span data-group>WD-2-135</span> · <span data-year>2026</span></p>
+  <p>Учебный проект.</p>
+</footer>
+<button id="top" type="button" aria-label="Наверх">↑</button>
+<script src="js/config.js"></script>
+<script src="js/egg.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

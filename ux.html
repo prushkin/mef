@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Учебное портфолио: практические работы, Blender, Figma, UX/UI">
+<title>Принципы UX/UI — Портфолио</title>
+<link rel="icon" href="images/deco/star8-l.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html"><b>&lt;/&gt;</b> <span data-author>Ткаченко Екатерина</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">☰ Меню</button>
+    <nav class="nav" id="nav" aria-label="Основное меню">
+<a href="index.html">Главная</a>
+<a href="works.html">Работы</a>
+<a href="blender.html">Blender</a>
+<a href="figma.html">Figma</a>
+<a href="ux.html" class="active" aria-current="page">UX/UI</a>
+<a href="tech.html">HTML и CSS</a>
+<a href="reviews.html">Отзывы</a>
+    </nav>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Переключить тему">☀ Светлая</button>
+  </div>
+</header>
+<main>
+<h1>Принципы <span>UX/UI</span></h1><p class="muted">Принципы, которые я применила при разработке портфолио и прототипов, и примеры из моих работ.</p><article class="card"><h3>1. Визуальная иерархия</h3><p><b>Зачем:</b> Чтобы сразу было видно, что главное.</p><p><b>Как применено:</b> Заголовок крупный и красный, подзаголовки поменьше, а обычный текст ещё меньше. Взгляд сам идёт сверху вниз.</p></article><article class="card"><h3>2. Контрастность</h3><p><b>Зачем:</b> Чтобы текст и кнопки было хорошо видно.</p><p><b>Как применено:</b> На тёмном фоне светлый текст, а кнопки ярко-красные. Для тех, кому так удобнее, есть светлая тема.</p></article><article class="card"><h3>3. Единообразие элементов</h3><p><b>Зачем:</b> Чтобы не приходилось привыкать к каждой странице заново.</p><p><b>Как применено:</b> Карточки, кнопки и формы везде выглядят одинаково, потому что стили лежат в одном файле.</p></article><article class="card"><h3>4. Удобная навигация</h3><p><b>Зачем:</b> Чтобы быстро найти нужное.</p><p><b>Как применено:</b> Меню всегда сверху, текущая страница подсвечена. На странице работ есть темы слева и поиск.</p></article><article class="card"><h3>5. Читаемость текста</h3><p><b>Зачем:</b> Чтобы глаза не уставали.</p><p><b>Как применено:</b> Шрифт не мелкий, между строчками есть воздух, а строки не растянуты на весь экран.</p></article><article class="card"><h3>6. Обратная связь</h3><p><b>Зачем:</b> Чтобы было понятно, что получилось, а что нет.</p><p><b>Как применено:</b> В форме ошибки пишутся прямо под полем, а после отправки появляется «Спасибо!». Кнопки меняются при наведении.</p></article><article class="card"><h3>7. Адаптивность</h3><p><b>Зачем:</b> Чтобы сайт нормально открывался на телефоне.</p><p><b>Как применено:</b> На маленьком экране меню прячется под кнопку, карточки встают в один столбик, а широкие таблицы прокручиваются.</p></article><article class="card"><h3>8. Группировка информации</h3><p><b>Зачем:</b> Чтобы связанное лежало рядом.</p><p><b>Как применено:</b> Работы разложены по темам, а поля формы идут в логичном порядке.</p></article><h2>Наглядно: палитра и контраст</h2>
+<div class="card"><p>Основные цвета сайта и пример контраста текста с фоном:</p>
+<div class="swatches"><div style="background:#12151d;color:#f2f3f7">Фон<br>#12151d</div><div style="background:#1b1f2a;color:#f2f3f7">Карточка<br>#1b1f2a</div><div style="background:#ff4658;color:#fff">Акцент<br>#ff4658</div><div style="background:#f2f3f7;color:#12151d">Текст<br>#f2f3f7</div></div>
+<p class="hint">Светлый текст на тёмном фоне хорошо читается. Акцентный красный используется только для главного: кнопок, заголовков и активного пункта меню.</p></div>
+<div class="card"><p><b>Визуальная иерархия в действии:</b></p><p style="font-size:30px;font-weight:700;margin:4px 0">Крупный заголовок</p><p style="font-size:20px;margin:4px 0;color:var(--accent)">Подзаголовок раздела</p><p style="margin:4px 0">Обычный текст абзаца: он мельче и спокойнее, поэтому взгляд идёт сверху вниз.</p></div>
+</main>
+<footer class="site-footer">
+  <span class="deco-wings small" aria-hidden="true"></span>
+  <img class="footer-cluster" src="images/deco/cluster.png" alt="">
+  <p class="sparkles" aria-hidden="true"><i></i><i class="big"></i><i></i></p>
+  <p><strong data-author>Ткаченко Екатерина</strong> · группа <span data-group>WD-2-135</span> · <span data-year>2026</span></p>
+  <p>Учебный проект.</p>
+</footer>
+<button id="top" type="button" aria-label="Наверх">↑</button>
+<script src="js/config.js"></script>
+<script src="js/egg.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

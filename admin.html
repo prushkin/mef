@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<meta name="description" content="Учебное портфолио: практические работы, Blender, Figma, UX/UI">
+<title>Панель владельца — Портфолио</title>
+<link rel="icon" href="images/deco/star8-l.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html"><b>&lt;/&gt;</b> <span data-author>Ткаченко Екатерина</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="nav">☰ Меню</button>
+    <nav class="nav" id="nav" aria-label="Основное меню">
+<a href="index.html">Главная</a>
+<a href="works.html">Работы</a>
+<a href="blender.html">Blender</a>
+<a href="figma.html">Figma</a>
+<a href="ux.html">UX/UI</a>
+<a href="tech.html">HTML и CSS</a>
+<a href="reviews.html">Отзывы</a>
+    </nav>
+    <button class="icon-btn" id="themeBtn" type="button" aria-label="Переключить тему">☀ Светлая</button>
+  </div>
+</header>
+<main>
+<h1>Панель <span>владельца</span></h1>
+<section id="loginBox" class="card" hidden><h2 style="margin-top:0">Вход</h2>
+<form id="loginForm" novalidate>
+<div class="form-row"><label for="lemail">Email</label><input id="lemail" name="email" type="email" autocomplete="username"></div>
+<div class="form-row"><label for="lpass">Пароль</label><input id="lpass" name="password" type="password" autocomplete="current-password"></div>
+<button class="btn" type="submit">Войти</button><p id="loginNotice" class="notice" hidden></p></form></section>
+<section id="panel" hidden>
+<p><button class="btn btn-outline btn-small" id="logoutBtn" type="button">Выйти</button></p>
+<p id="adminNotice" class="notice" hidden></p>
+<form id="recordForm" class="card" novalidate><h2 id="formTitle" style="margin-top:0">Новая запись</h2>
+<div class="two-cols"><div class="form-row"><label for="a-name">Имя *</label><input id="a-name" name="name" type="text"></div>
+<div class="form-row"><label for="a-email">Email</label><input id="a-email" name="email" type="email"></div>
+<div class="form-row"><label for="a-rating">Оценка *</label><select id="a-rating" name="rating"><option value="">Выберите…</option><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select></div>
+<div class="form-row"><label for="a-cat">Тема *</label><select id="a-cat" name="category"><option value="">Выберите…</option></select></div></div>
+<div class="form-row"><label for="a-msg">Сообщение *</label><textarea id="a-msg" name="message" rows="3"></textarea></div>
+<button class="btn" type="submit">Сохранить</button> <button class="btn btn-outline" id="cancelEdit" type="button" hidden>Отмена</button></form>
+<h2>Все записи (с email)</h2>
+<div class="table-wrap"><table><thead><tr><th>№</th><th>Имя</th><th>Email</th><th>Оценка</th><th>Тема</th><th>Сообщение</th><th>Дата</th><th></th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+</main>
+<footer class="site-footer">
+  <span class="deco-wings small" aria-hidden="true"></span>
+  <img class="footer-cluster" src="images/deco/cluster.png" alt="">
+  <p class="sparkles" aria-hidden="true"><i></i><i class="big"></i><i></i></p>
+  <p><strong data-author>Ткаченко Екатерина</strong> · группа <span data-group>WD-2-135</span> · <span data-year>2026</span></p>
+  <p>Учебный проект. · <a href="admin.html">Вход для владельца</a></p>
+</footer>
+<button id="top" type="button" aria-label="Наверх">↑</button>
+<script src="js/config.js"></script>
+<script src="js/egg.js"></script>
+<script src="js/main.js"></script>
+<script src="js/validate.js"></script>
+<script src="js/db.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>
